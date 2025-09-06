@@ -9,13 +9,13 @@ OR run them separately using GCC (or clang) and python (see below)
 g++ python_main_ipsc_baseline.cpp -shared -fPIC -Ofast -o pycppipsc
 python3 createData.py 
 This will create the dataset (itotal_all.npy) needed for training in the folder.
+
 Step 2: Train the Model
 Use the training script on the generated data 
 python3 DL1.py 
 This trains the network and saves the trained weights/outputs in the folders: test21 and valid.
 
 Step 3: Predict with the Model
-
 Load the trained model and run predictions:
 In the experimental folder
 1.	python3 prepareData.py (line 16 -> for input experimental recording file name)
