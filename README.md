@@ -21,6 +21,9 @@ In the experimental folder
 1.	python3 prepareData.py (line 16 -> for input experimental recording file name)
 2.	python3 experimental_results_test.py (line159 -> for output parameter file name)
 This call trained model (best_model.keras) in the folder test21
-Requirements
+
+Requirements:
+
 Python 3.10+, TensorFlow 2.18+, GCC compiler (or Clang)
+
 Packages: numpy, pickle, torch, matplotlib, os, glob
