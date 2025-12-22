@@ -1,4 +1,4 @@
-# Digital-Twin-for-the-Win-Personalized-Cardiac-Electrophysiology
+# Large-scale synthetic data enable digital twins of human excitable cells
 
 Usage Instructions
 
